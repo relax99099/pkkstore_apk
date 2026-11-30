@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "1.23",
-  "apkUrl": "https://github.com/relax99099/pkkstore_apk/releases/download/v1.23/PKKStore-v1.23.apk",
-  "notes": "vless & vless reality protocol ချိတ်ဆက်အသုံးပြုနိုင်ပါပြီ။ Protocol အားလုံးချိတ်ဆက်နိုင်အောင် ပြုပြင်ထားပါတယ်။ v1.23 ကို update လုပ်နိုင်ပါပြီ။",
+  "versionCode": 24,
+  "versionName": "1.24",
+  "apkUrl": "https://github.com/relax99099/pkkstore_apk/releases/download/v1.24/PKKStore-v1.24.apk",
+  "notes": "Simple UI change. v1.24 ကို update လုပ်နိုင်ပါပြီ။",
   "minVersionCode": 20,
   "windowsVersionCode": 11,
   "windowsVersionName": "1.0.11",
