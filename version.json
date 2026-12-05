@@ -1,11 +1,11 @@
 {
-  "versionCode": 24,
-  "versionName": "1.24",
-  "apkUrl": "https://github.com/relax99099/pkkstore_apk/releases/download/v1.24/PKKStore-v1.24.apk",
-  "notes": "Simple UI change. v1.24 ကို update လုပ်နိုင်ပါပြီ။",
-  "minVersionCode": 20,
-  "windowsVersionCode": 11,
-  "windowsVersionName": "1.0.11",
-  "windowsExeUrl": "https://github.com/relax99099/pkkstore_apk/releases/download/win-v1.0.11/PKKStore_1.0.11_x64-setup.exe",
-  "windowsPublicExeUrl": "https://github.com/relax99099/pkkstore_apk/releases/download/win-v1.0.11/PKKStore_1.0.11_x64-setup.exe"
+  "versionCode": 25,
+  "versionName": "1.25",
+  "apkUrl": "https://github.com/relax99099/pkkstore_apk/releases/download/v1.25/PKKStore-v1.25.apk",
+  "notes": "v1.25 ကို update လုပ်နိုင်ပါပြီ။",
+  "minVersionCode": 24,
+  "windowsVersionCode": 12,
+  "windowsVersionName": "1.0.12",
+  "windowsExeUrl": "https://github.com/relax99099/pkkstore_apk/releases/download/win-v1.0.12/PKKStore_1.0.12_x64-setup.exe",
+  "windowsPublicExeUrl": "https://github.com/relax99099/pkkstore_apk/releases/download/win-v1.0.12/PKKStore_1.0.12_x64-setup.exe"
 }
